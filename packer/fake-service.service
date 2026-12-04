@@ -1,0 +1,17 @@
+[Unit]
+Description=Fake Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=fakeservice
+Group=fakeservice
+Environment="LISTEN_ADDR=0.0.0.0:9090"
+Environment="NAME=fake-service"
+Environment="MESSAGE=Hello from Packer AMI"
+ExecStart=/usr/local/bin/fake-service
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

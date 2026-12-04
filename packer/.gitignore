@@ -1,0 +1,6 @@
+packer_cache/
+crash.log
+*.pkrvars.hcl
+manifest.json
+.fake-chain.env
+.DS_Store
